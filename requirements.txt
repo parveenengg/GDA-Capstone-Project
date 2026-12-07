@@ -1,8 +1,7 @@
 streamlit
-Python
 numpy
 pandas
 matplotlib
-Seaborn
-zoneinfo
+seaborn
 pytz
+plotly
